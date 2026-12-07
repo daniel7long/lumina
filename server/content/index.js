@@ -23,6 +23,10 @@ import { toeflReadingCourse } from './tfread/index.js';
 import { toeflListeningCourse } from './tflisten/index.js';
 import { toeflWritingCourse } from './tfwrite/index.js';
 import { toeflSpeakingCourse } from './tfspeak/index.js';
+import { ieltsReadingCourse } from './ielrd/index.js';
+import { ieltsListeningCourse } from './ielli/index.js';
+import { ieltsWritingCourse } from './ielwr/index.js';
+import { ieltsSpeakingCourse } from './ielsp/index.js';
 
 export const library = [
   { key: 'english', course: englishCourse },
@@ -49,4 +53,8 @@ export const library = [
   { key: 'tflisten', course: toeflListeningCourse },
   { key: 'tfwrite', course: toeflWritingCourse },
   { key: 'tfspeak', course: toeflSpeakingCourse },
+  { key: 'ielrd', course: ieltsReadingCourse },
+  { key: 'ielli', course: ieltsListeningCourse },
+  { key: 'ielwr', course: ieltsWritingCourse },
+  { key: 'ielsp', course: ieltsSpeakingCourse },
 ];
