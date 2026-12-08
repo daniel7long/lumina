@@ -9,6 +9,27 @@ import { cyberCourse } from './cyber/index.js';
 import { staticsCourse } from './statics/index.js';
 import { psychologyCourse } from './psychology/index.js';
 import { astronomyCourse } from './astronomy/index.js';
+import { apCalculusCourse } from './apcalc/index.js';
+import { apEconomicsCourse } from './apecon/index.js';
+import { apStatisticsCourse } from './apstats/index.js';
+import { apPhysicsCourse } from './apphys/index.js';
+import { apChemistryCourse } from './apchem/index.js';
+import { apBiologyCourse } from './apbio/index.js';
+import { apComputerScienceCourse } from './apcs/index.js';
+import { apWorldHistoryCourse } from './apwh/index.js';
+import { apEnglishLiteratureCourse } from './aplit/index.js';
+import { apGeographyCourse } from './apgeo/index.js';
+import { apAstronomyCourse } from './apastro/index.js';
+import { toeflReadingCourse } from './tfread/index.js';
+import { toeflListeningCourse } from './tflisten/index.js';
+import { toeflWritingCourse } from './tfwrite/index.js';
+import { toeflSpeakingCourse } from './tfspeak/index.js';
+import { ieltsReadingCourse } from './ielrd/index.js';
+import { ieltsListeningCourse } from './ielli/index.js';
+import { ieltsWritingCourse } from './ielwr/index.js';
+import { ieltsSpeakingCourse } from './ielsp/index.js';
+import { apiDesignCourse } from './apidesign/index.js';
+import { langchainCourse } from './langchain/index.js';
 
 export const library = [
   { key: 'english', course: englishCourse },
@@ -21,4 +42,25 @@ export const library = [
   { key: 'statics', course: staticsCourse },
   { key: 'psychology', course: psychologyCourse },
   { key: 'astronomy', course: astronomyCourse },
+  { key: 'apcalc', course: apCalculusCourse },
+  { key: 'apecon', course: apEconomicsCourse },
+  { key: 'apstats', course: apStatisticsCourse },
+  { key: 'apphys', course: apPhysicsCourse },
+  { key: 'apchem', course: apChemistryCourse },
+  { key: 'apbio', course: apBiologyCourse },
+  { key: 'apcs', course: apComputerScienceCourse },
+  { key: 'apwh', course: apWorldHistoryCourse },
+  { key: 'aplit', course: apEnglishLiteratureCourse },
+  { key: 'apgeo', course: apGeographyCourse },
+  { key: 'apastro', course: apAstronomyCourse },
+  { key: 'tfread', course: toeflReadingCourse },
+  { key: 'tflisten', course: toeflListeningCourse },
+  { key: 'tfwrite', course: toeflWritingCourse },
+  { key: 'tfspeak', course: toeflSpeakingCourse },
+  { key: 'ielrd', course: ieltsReadingCourse },
+  { key: 'ielli', course: ieltsListeningCourse },
+  { key: 'ielwr', course: ieltsWritingCourse },
+  { key: 'ielsp', course: ieltsSpeakingCourse },
+  { key: 'apidesign', course: apiDesignCourse },
+  { key: 'langchain', course: langchainCourse },
 ];
