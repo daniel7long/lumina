@@ -78,7 +78,7 @@ const CATEGORY_MOTIF = {
 };
 const SLUG_MOTIF = [
   [/calculus/, 'calc'], [/economic/, 'sd'], [/statistics|probability/, 'bell'], [/java/, 'cup'], [/python/, 'code'],
-  [/cyber|security/, 'shield'], [/management|business/, 'chart'], [/biolog/, 'dna'], [/static|engineering/, 'truss'],
+  [/cyber|security/, 'shield'], [/management|business/, 'chart'], [/biolog/, 'dna'], [/data[ -]engineering|analyst/, 'code'], [/static|engineering/, 'truss'],
   [/geograph/, 'map'], [/histor/, 'globe'], [/literature|literary/, 'book'], [/psycholog/, 'neurons'], [/astronom|space/, 'planet'], [/physics/, 'atom'], [/chemist/, 'flask'], [/english|language/, 'speech'],
 ];
 /** Picks the illustration for a course from its slug, falling back to its category. */

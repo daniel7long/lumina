@@ -30,6 +30,8 @@ import { ieltsWritingCourse } from './ielwr/index.js';
 import { ieltsSpeakingCourse } from './ielsp/index.js';
 import { apiDesignCourse } from './apidesign/index.js';
 import { langchainCourse } from './langchain/index.js';
+import { dataEngineeringCourse } from './dataeng/index.js';
+import { analystProgrammingCourse } from './analystprog/index.js';
 
 export const library = [
   { key: 'english', course: englishCourse },
@@ -63,4 +65,6 @@ export const library = [
   { key: 'ielsp', course: ieltsSpeakingCourse },
   { key: 'apidesign', course: apiDesignCourse },
   { key: 'langchain', course: langchainCourse },
+  { key: 'dataeng', course: dataEngineeringCourse },
+  { key: 'analystprog', course: analystProgrammingCourse },
 ];
