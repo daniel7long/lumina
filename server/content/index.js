@@ -33,6 +33,7 @@ import { langchainCourse } from './langchain/index.js';
 import { dataEngineeringCourse } from './dataeng/index.js';
 import { analystProgrammingCourse } from './analystprog/index.js';
 import { aiPolicyApCourse } from './aipolicyap/index.js';
+import { agenticCourse } from './agentic/index.js';
 
 export const library = [
   { key: 'english', course: englishCourse },
@@ -69,4 +70,5 @@ export const library = [
   { key: 'dataeng', course: dataEngineeringCourse },
   { key: 'analystprog', course: analystProgrammingCourse },
   { key: 'aipolicyap', course: aiPolicyApCourse },
+  { key: 'agentic', course: agenticCourse },
 ];
